@@ -1,6 +1,6 @@
 # Template file for 'gram'
 pkgname=gram
-version=3.6.1
+version=3.7.0
 revision=1
 archs="x86_64"
 depends="vulkan-loader wayland fontconfig hicolor-icon-theme desktop-file-utils"
@@ -10,7 +10,7 @@ maintainer="creations <creations@creations.works>"
 license="GPL-3.0-or-later, AGPL-3.0-or-later, Apache-2.0"
 homepage="https://codeberg.org/GramEditor/gram"
 distfiles="https://codeberg.org/GramEditor/gram/releases/download/${version}/gram-linux-x86_64-${version}.tar.gz"
-checksum=ded1a9e5abfe16c9f46fddcb916f0d05c569c46079c53493f6a122f3271987c3
+checksum=573a34aa02e78b9c71a665085137babb9159faa3da6482afd4fa8d354555932e
 wrksrc="gram.app"
 nostrip=yes
 allow_unknown_shlibs=yes
