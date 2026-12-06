@@ -1,6 +1,6 @@
 # Template file for 'protonplus'
 pkgname=protonplus
-version=0.6.9
+version=0.6.10
 revision=1
 build_style=meson
 hostmakedepends="meson pkg-config gettext vala glib-devel desktop-file-utils"
@@ -13,5 +13,5 @@ maintainer="creations <creations@creations.works>"
 license="GPL-3.0-or-later"
 homepage="https://github.com/Vysp3r/protonplus"
 distfiles="https://github.com/Vysp3r/protonplus/archive/refs/tags/v${version}.tar.gz"
-checksum=d259e6f5ee04d20bf2adb80a0d1207a9b5dd9b77a1f7bbf8c0042535942f6583
+checksum=cbc7ab2235d60ccc32aa17680aeb98ebba27a59519eb464b78b3237931a1be0f
 wrksrc="ProtonPlus-${version}"
