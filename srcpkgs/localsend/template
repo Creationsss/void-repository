@@ -1,6 +1,6 @@
 # Template file for 'localsend'
 pkgname=localsend
-version=1.19.0
+version=1.19.1
 revision=1
 archs="x86_64"
 create_wrksrc=yes
@@ -11,7 +11,7 @@ maintainer="creations <creations@creations.works>"
 license="Apache-2.0"
 homepage="https://github.com/localsend/localsend"
 distfiles="https://github.com/localsend/localsend/releases/download/v${version}/LocalSend-${version}-linux-x86-64.tar.gz"
-checksum=b62c6a53d3b4a5e3b02b426040af806f9ff7bd8bf971c4ea1cc157c383233ea3
+checksum=da61fe11af4ce680082206cd8b59dcad214a960dd2336956fea04a7145b8a28e
 nostrip=yes
 
 do_install() {
