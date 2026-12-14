@@ -1,6 +1,6 @@
 # Template file for 'r2modman'
 pkgname=r2modman
-version=3.2.21
+version=3.2.22
 revision=1
 archs="x86_64"
 create_wrksrc=yes
@@ -11,7 +11,7 @@ maintainer="creations <creations@creations.works>"
 license="MIT"
 homepage="https://r2modman.net"
 distfiles="https://github.com/ebkr/r2modmanPlus/releases/download/v${version}/r2modman-${version}.AppImage"
-checksum=ff2562c9503c48417d2ca3358967030dbf3e9f318ebe1c5547191457e09d31b6
+checksum=3bb6423be6aa19c0df4691bde27b331ebe9d68d36d14fb56110c5f3c842d58b6
 nostrip=yes
 allow_unknown_shlibs=yes
 skip_extraction="r2modman-${version}.AppImage"
