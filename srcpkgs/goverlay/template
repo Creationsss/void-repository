@@ -1,6 +1,6 @@
 # Template file for 'goverlay'
 pkgname=goverlay
-version=2.1
+version=2.1.1
 revision=1
 _appimage="goverlay-${version}-x86_64.AppImage"
 archs="x86_64"
@@ -11,7 +11,7 @@ maintainer="creations <creations@creations.works>"
 license="GPL-3.0-or-later"
 homepage="https://github.com/benjamimgois/goverlay"
 distfiles="https://github.com/benjamimgois/goverlay/releases/download/${version}/${_appimage}"
-checksum=9d99eca40e5320c7fba3b3bade2bae03e9b73cb44b20f561ed9f26195c52460f
+checksum=0afcd379930f86fecfaa41f26a3f6a6e48053b9ffcec0924f13cbde24fe08249
 nostrip=yes
 allow_unknown_shlibs=yes
 

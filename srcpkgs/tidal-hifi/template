@@ -1,6 +1,6 @@
 # Template file for 'tidal-hifi'
 pkgname=tidal-hifi
-version=9.0.1
+version=9.1.0
 revision=1
 archs="x86_64"
 depends="gtk+3 nss libXtst alsa-lib hicolor-icon-theme desktop-file-utils"
@@ -10,7 +10,7 @@ maintainer="creations <creations@creations.works>"
 license="MIT"
 homepage="https://github.com/Mastermindzh/tidal-hifi"
 distfiles="https://github.com/Mastermindzh/tidal-hifi/releases/download/${version}/tidal-hifi-${version}.tar.gz"
-checksum=04be52c6b6f796918e6a0df4cd7107ba81f7a2c9d1e30e0a9d0ea88abc1cfbef
+checksum=de385a61587ddc74819ea6837372e67f309efcda7351104107ad5bff0689d5f2
 nostrip=yes
 allow_unknown_shlibs=yes
 
