@@ -97,7 +97,7 @@ jobs:
                   echo "### auto-update results" >> "$GITHUB_STEP_SUMMARY"
                   if [ -s /tmp/autoupdate-result ]; then
                     while read -r n o nw st; do
-                      [ "$st" = buildfail ] && st=" **build failed**" || st=""
+                      case "$st" in buildfail) st=" **build failed**" ;; fetchfail) st=" **download failed**" ;; *) st="" ;; esac
                       echo "- \`$n\`: $o -> $nw$st" >> "$GITHUB_STEP_SUMMARY"
                     done < /tmp/autoupdate-result
                   else

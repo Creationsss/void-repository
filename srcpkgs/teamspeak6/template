@@ -1,10 +1,10 @@
 # Template file for 'teamspeak6'
 pkgname=teamspeak6
-version=6.0.0beta4.1
+version=6.0.0beta5.3
 revision=1
 archs="x86_64"
 create_wrksrc=yes
-_relver=6.0.0-beta4.1
+_relver=6.0.0-beta5.3
 depends="gtk+3 libX11 libXcomposite libXdamage libXext libXfixes libXrandr
  libXrender libXScrnSaver libXtst alsa-lib atk at-spi2-atk at-spi2-core cairo
  libcups dbus-libs libdrm expat libgbm libnotify nspr nss pango eudev-libudev
@@ -15,8 +15,8 @@ _no_vcheck=yes
 maintainer="creations <creations@creations.works>"
 license="custom:TeamSpeak"
 homepage="https://www.teamspeak.com"
-distfiles="https://files.teamspeak-services.com/pre_releases/client/${_relver}/teamspeak-client.tar.gz>teamspeak6-${version}.tar.gz"
-checksum=edfd154102dae0683baa05cc55fa0f60f6b33d103db98797db9d63de61da48ba
+distfiles="https://files.teamspeak-services.com/pre_releases/client/${_relver}/teamspeak-client.tar.xz>teamspeak6-${version}.tar.xz"
+checksum=86e4a33def2cb9229b86fbda34bb1129855fbbbe9870cea821419914bf378d35
 nostrip=yes
 allow_unknown_shlibs=yes
 

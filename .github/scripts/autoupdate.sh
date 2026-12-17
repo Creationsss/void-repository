@@ -50,6 +50,11 @@ version_ignored() (
 
 revert() { mv "$1.orig" "$1"; }
 
+fetch_sum() {
+    cp "$1.bumped" "$1"
+    timeout 300 xgensum -i -f "$1" >/tmp/xg-"$2".log 2>&1
+}
+
 latest_for() { jq -r --arg n "$1" '.packages[$n] | select(.status=="update") | .latest // empty' "$VERSIONS" 2>/dev/null; }
 
 updated=0
@@ -75,9 +80,15 @@ for d in "$REPO"/srcpkgs/*/; do
 
     echo ":: $name: $cur -> $new (trying)"
     sed -i "s/^version=.*/version=$new/;s/^revision=.*/revision=1/" "$t"
+    cp "$t" "$t.bumped"
 
-    if ! timeout 300 xgensum -i -f "$t" >/tmp/xg-"$name".log 2>&1; then
-        echo "   checksum/fetch failed -> revert"; revert "$t"; continue
+    fetched=yes
+    fetch_sum "$t" "$name" || { sleep "${FETCH_RETRY_DELAY:-30}"; fetch_sum "$t" "$name"; } || fetched=no
+    rm -f "$t.bumped"
+    if [ "$fetched" = no ]; then
+        echo "   checksum/fetch failed -> revert"; revert "$t"
+        echo "$name ${cur}_${rev} ${new}_1 fetchfail" >> "$OUT"
+        continue
     fi
     if [ "$(sed -n 's/^checksum=//p' "$t")" = "$(sed -n 's/^checksum=//p' "$t.orig")" ]; then
         echo "   distfile unchanged by version bump (commit-pinned?) -> skip"; revert "$t"; continue

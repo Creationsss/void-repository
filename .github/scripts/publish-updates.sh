@@ -41,7 +41,20 @@ fails=0
 
 while read -r name old new status; do
     [ -n "$name" ] || continue
-    if [ "$status" = buildfail ]; then
+    if [ "$status" = fetchfail ]; then
+        fails=$((fails + 1))
+        bf="$(mktemp)"
+        {
+            printf 'Auto-update could not download `%s` (%s -> %s).\n' "$name" "$old" "$new"
+            printf 'Upstream may have renamed or moved the file, so check `distfiles`. Nothing was pushed.\n\n'
+            printf 'Last lines of the fetch log:\n\n'
+            printf '```\n'
+            tail -n 40 "$LOGDIR/xg-$name.log" 2>/dev/null || printf '(fetch log unavailable)\n'
+            printf '```\n'
+        } > "$bf"
+        open_issue "autoupdate: $name failed to download ($new)" "$bf"
+        rm -f "$bf"
+    elif [ "$status" = buildfail ]; then
         fails=$((fails + 1))
         git checkout -- "srcpkgs/$name/template" 2>/dev/null || true
         bf="$(mktemp)"

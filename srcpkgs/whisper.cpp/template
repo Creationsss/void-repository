@@ -1,6 +1,6 @@
 # Template file for 'whisper.cpp'
 pkgname=whisper.cpp
-version=1.9.3
+version=1.9.6
 revision=1
 _no_vcheck=yes
 archs="x86_64"
@@ -22,7 +22,7 @@ maintainer="creations <creations@creations.works>"
 license="MIT"
 homepage="https://github.com/ggml-org/whisper.cpp"
 distfiles="https://github.com/ggml-org/whisper.cpp/archive/refs/tags/v${version}.tar.gz"
-checksum=1650f884effba487025143bd8facd2f9fb40a83b3737a732803c67a8d659d9c0
+checksum=7ab15dc88022d2425ad94dcffd8abbf1b6d7018089b4e48d6b40780738e0b445
 
 do_install() {
 	vbin build/bin/whisper-cli
