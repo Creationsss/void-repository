@@ -1,6 +1,6 @@
 # Template file for 'bitwarden'
 pkgname=bitwarden
-version=2026.11.1
+version=2026.11.2
 revision=1
 archs="x86_64"
 create_wrksrc=yes
@@ -11,7 +11,7 @@ maintainer="creations <creations@creations.works>"
 license="GPL-3.0-only"
 homepage="https://bitwarden.com"
 distfiles="https://github.com/bitwarden/clients/releases/download/desktop-v${version}/oss-bitwarden_${version}_x64.tar.gz"
-checksum=041d4d41d4219e51669a1bc060f07a2e132d30598a20fce627f2d072c8624941
+checksum=6a371eafbd7842d2ff6c921ef2ba2419845c0847601242f0bbb810afc618f7cc
 nostrip=yes
 
 do_install() {

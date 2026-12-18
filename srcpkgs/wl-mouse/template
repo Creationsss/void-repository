@@ -1,6 +1,6 @@
 # Template file for 'wl-mouse'
 pkgname=wl-mouse
-version=0.2.0
+version=0.3.0
 revision=1
 archs="x86_64"
 depends="eudev"
@@ -10,7 +10,7 @@ maintainer="creations <creations@creations.works>"
 license="AGPL-3.0-or-later"
 homepage="https://heliopolis.live/creations/wl-mouse"
 distfiles="https://heliopolis.live/creations/wl-mouse/releases/download/${version}/wl-mouse-linux-x86_64>wl-mouse-${version}"
-checksum=19f102c20ede5acec5d9a6f7140fee5f44bdc1daabf165ae1fa90a3e4435809b
+checksum=4c0eab986dfa34709c9a2ce65a2926ea9b6852ad3c7b45124c0084d2a0a9ffcc
 nostrip=yes
 skip_extraction="wl-mouse-${version}"
 
