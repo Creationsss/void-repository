@@ -1,6 +1,6 @@
 # Template file for 'equibop'
 pkgname=equibop
-version=3.3.7
+version=3.3.8
 revision=1
 _electronver=35
 hostmakedepends="gcc nodejs nodejs-devel python3 pkg-config libglib-devel"
@@ -11,7 +11,7 @@ maintainer="creations <creations@creations.works>"
 license="GPL-3.0-or-later"
 homepage="https://github.com/Equicord/Equibop"
 distfiles="https://github.com/Equicord/Equibop/archive/refs/tags/v${version}.tar.gz"
-checksum=f2c0dd17306df5de320888d2e57efdb443478d08785c1b39bbd6bd9f551754f7
+checksum=06729cefc62d80252bb7f486440df89493a38711128561fd88a0720112052944
 _githash=8e2746f4a422e8c3da5741c603bb0a013b992e7a
 wrksrc="Equibop-${version}"
 nostrip=yes
