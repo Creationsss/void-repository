@@ -1,13 +1,13 @@
 # Template file for 'hyprgraphics'
 pkgname=hyprgraphics
-version=0.8.0
+version=0.9.0
 revision=1
 archs="x86_64"
 build_style=cmake
 configure_args="--no-warn-unused-cli"
 hostmakedepends="cmake pkgconf"
 makedepends="cairo-devel pango-devel file-devel giflib-devel hyprutils
- libjpeg-turbo-devel libjxl-devel libspng librsvg-devel
+ libjpeg-turbo-devel libjxl-devel libpng-devel librsvg-devel
  libwebp-devel pixman-devel libglvnd-devel libdrm-devel"
 short_desc="Hyprland graphics resources and utilities"
 _category=Hyprland
@@ -16,7 +16,7 @@ maintainer="creations <creations@creations.works>"
 license="BSD-3-Clause"
 homepage="https://github.com/hyprwm/hyprgraphics"
 distfiles="https://github.com/hyprwm/hyprgraphics/archive/refs/tags/v${version}.tar.gz"
-checksum=5e460b1d9750b5345d4a8510bcbe91c89d30489c7f8ca29787a980d88874cd91
+checksum=3767a6679f36b4c2ae5dacf42cf1f4d0cf9ba43752990ea15729461d141b9641
 make_check=no # cant run in sandbox
 
 post_install() {

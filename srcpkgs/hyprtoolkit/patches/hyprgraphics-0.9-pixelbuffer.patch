@@ -1,0 +1,23 @@
+Fix build against hyprgraphics 0.9.0, whose deprecated Hyprgraphics::SPixelBuffer
+alias makes SPixelBuffer ambiguous here.
+
+--- a/src/screencopy/WaylandScreencopyFrame.cpp
++++ b/src/screencopy/WaylandScreencopyFrame.cpp
+@@ -41,7 +41,7 @@
+     return result;
+ }
+ 
+-std::expected<SPixelBuffer, eScreencopyError> CWaylandScreencopyFrame::readPixels(const std::optional<CBox>& region) {
++std::expected<Hyprtoolkit::SPixelBuffer, eScreencopyError> CWaylandScreencopyFrame::readPixels(const std::optional<CBox>& region) {
+     const CBox FULL = {{}, size()};
+     const auto BOX  = region ? region->copy().round().intersection(FULL) : FULL;
+     if (BOX.empty())
+@@ -58,7 +58,7 @@
+     if (m_transform != HYPRUTILS_TRANSFORM_NORMAL)
+         pixels = Transform::pixelsToUpright(pixels, BOX.size(), m_transform);
+ 
+-    return SPixelBuffer{.size = BOX.size(), .data = std::move(pixels)};
++    return Hyprtoolkit::SPixelBuffer{.size = BOX.size(), .data = std::move(pixels)};
+ }
+ 
+ SP<IRendererTexture> CWaylandScreencopyFrame::texture(eImageFitMode fitMode) {
