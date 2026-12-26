@@ -1,0 +1,26 @@
+# Template file for 'hush'
+pkgname=hush
+version=1.1.1
+revision=1
+archs="x86_64"
+wrksrc="hush_v${version}_x86_64-linux"
+depends="glib-networking pipewire"
+short_desc="NVIDIA Maxine AI noise suppression as a PipeWire virtual microphone"
+_category=Media
+maintainer="creations <creations@creations.works>"
+license="MIT"
+homepage="https://github.com/UMCEKO/hush"
+distfiles="https://github.com/UMCEKO/hush/releases/download/v${version}/hush_v${version}_x86_64-linux.tar.gz"
+checksum=5c94a025146a3d02f943d32c5ced8e20c1e674c8a15ebef6b851a572de4a17c2
+nostrip=yes
+allow_unknown_shlibs=yes
+
+do_install() {
+	vbin hush
+	vbin hushd
+	vinstall io.github.umceko.hush.desktop 644 usr/share/applications
+	vinstall hush.svg 644 usr/share/icons/hicolor/scalable/apps io.github.umceko.hush.svg
+	vlicense LICENSE
+	vlicense NVIDIA_NOTICE.txt
+	vlicense FONT_LICENSES.txt
+}
