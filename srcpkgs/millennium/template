@@ -1,6 +1,6 @@
 # Template file for 'millennium'
 pkgname=millennium
-version=3.9.0
+version=3.10.0
 revision=1
 archs="x86_64"
 create_wrksrc=yes
@@ -12,7 +12,7 @@ license="MIT"
 homepage="https://github.com/SteamClientHomebrew/Millennium"
 distfiles="https://github.com/SteamClientHomebrew/Millennium/releases/download/v${version}/millennium-v${version}-linux-x86_64.tar.gz
  https://raw.githubusercontent.com/SteamClientHomebrew/Millennium/v${version}/LICENSE.md"
-checksum="c5267f111c08b5a3c49d258c4caf3e45b863cdc9cd4b9b3f9767d387ce69a45c
+checksum="f35922000d7fc51274a2fbe592d65884b304afccd55819b3e3eb5c3c7b154b49
  f01d1b8bce439ee29491817247a38611c41f7d1de4360b5577d4498d103fbf8b"
 skip_extraction="LICENSE.md"
 nostrip=yes
