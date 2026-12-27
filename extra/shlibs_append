@@ -6,4 +6,4 @@ libhyprwire.so.3 hyprwire-0.3.1_1
 libaquamarine.so.15 aquamarine-0.16.0_1
 libspng.so.0 libspng-0.7.4_1
 liblua5.5.so.5.5 lua55-5.5.0_1
-libhyprtoolkit.so.8 hyprtoolkit-0.8.0_1
+libhyprtoolkit.so.9 hyprtoolkit-0.9.0_1

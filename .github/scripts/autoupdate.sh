@@ -101,6 +101,7 @@ for d in "$REPO"/srcpkgs/*/; do
             ./xbps-src binary-bootstrap >/dev/null 2>&1 || true
             [ -x /usr/local/bin/bun ] && cp /usr/local/bin/bun masterdir-x86_64/usr/bin/bun 2>/dev/null || true
         fi
+        ./xbps-src clean "$name" >/dev/null 2>&1 || true
         ./xbps-src -j"$J" pkg "$name" >/tmp/build-"$name".log 2>&1 || status=buildfail
     fi
 
