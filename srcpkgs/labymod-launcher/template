@@ -1,6 +1,6 @@
 # Template file for 'labymod-launcher'
 pkgname=labymod-launcher
-version=3.2.5
+version=3.2.6
 revision=1
 archs="x86_64"
 create_wrksrc=yes
@@ -13,7 +13,7 @@ maintainer="creations <creations@creations.works>"
 license="custom:Proprietary"
 homepage="https://www.labymod.net"
 distfiles="https://releases.r2.labymod.net/launcher/linux/x64/labymodlauncher_latest_amd64.deb>labymodlauncher_${version}_amd64.deb"
-checksum=efcfc1ba423bfbfc87371ae3bcbeaf24baba9cab16b2daef92db34c843e295ab
+checksum=058b0e519f2ab8d959d626af628212fe94882b75dbf0e782216eb67d4c9e8630
 nostrip=yes
 _vcheck_api="labymod"
 allow_unknown_shlibs=yes

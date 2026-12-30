@@ -1,6 +1,6 @@
 # Template file for 'faugus-launcher'
 pkgname=faugus-launcher
-version=2.7.2
+version=2.7.4
 revision=1
 build_style=meson
 hostmakedepends="pkg-config gettext gtk-update-icon-cache python3-packaging-bootstrap"
@@ -13,7 +13,7 @@ maintainer="creations <creations@creations.works>"
 license="MIT"
 homepage="https://github.com/Faugus/faugus-launcher"
 distfiles="https://github.com/Faugus/faugus-launcher/archive/refs/tags/${version}.tar.gz"
-checksum=90a52c1c8bd39937842e992e82bb0f8cec2501d65ea97d9fff0189c0865610a2
+checksum=292691408b8a1aed385e81d50f0811e16d338589ca5561e42a2a6e2c15374e4d
 
 post_install() {
 	vlicense LICENSE
